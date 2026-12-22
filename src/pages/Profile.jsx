@@ -1,6 +1,7 @@
 import Menu from "../components/Menu"
 import Footer from "../components/Footer"
-import styles from "./Perfil.module.css"
+import styles from "../styles/Perfil.module.css"
+
 
 
 function Profile() {

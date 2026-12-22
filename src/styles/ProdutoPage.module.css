@@ -1,0 +1,23 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 30px;
+    border: 2px solid red;
+    gap: 30px
+}
+
+.post {
+    color: white;
+    height: calc(100vh - 80px); /* altura da tela menos as margens */
+    border: 1px solid yellow;
+}
+
+.comment {
+    color: white;
+    border: 1px solid blue;
+}   
+
+
+.commentIcon {
+    width: 35px;
+}

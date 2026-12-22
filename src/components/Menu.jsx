@@ -1,4 +1,4 @@
-import styles from "./Menu.module.css";
+import styles from "../styles/Menu.module.css";
 import { useState } from "react";
 import { Route, Routes, useNavigate } from "react-router-dom";
 
