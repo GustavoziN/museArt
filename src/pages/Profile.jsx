@@ -1,11 +1,14 @@
 import Menu from "../components/Menu"
 import Footer from "../components/Footer"
 import styles from "../styles/Perfil.module.css"
+import { useState } from 'react'
+import { MessageCircle, Heart } from "lucide-react";
+import ItemCollection from "../components/ItemCollection";
 
 
 
 function Profile() {
-
+    const [curtiu, setCurtiu] = useState(false);
     const cardImages = [
         {
             urlImage: "https://s3-alpha-sig.figma.com/img/50b5/eddc/c16a90be35edd5acef25a4649fb1941e?Expires=1704067200&Signature=A6xeACtOOOhoHQCZbVXmeWWT41U5uYwu0hUJ24v9HwN-vFXUgG~Nbb8yHDbaOw8ux3BLfA2uNW1Xh6NYyVk2kf~0Ie5Pd1tRpMGPJKrOBWkilF7jFq0ucHBsxQyVhnYro7rPTnSd9wZKhGe3Tosiy7Hbe1YBm0DTw54Ge~yddNRp62-DAi7YFSZ~tJCb-RcMqnB5zq3IgK3RgKT9~gpdqdQumBKDq5zsKrT8~obEZV8a3xws9VtIIYmN~VKF2RuHJpfRlrEPJDy8S7QS60WEOwfgmG6-8aZbUDh7CUVJBc9dnfMJMm-8SqVH0ELV0UAE9C9bkwI8-2Sh~5~rK1Viqw__&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4",
@@ -59,26 +62,11 @@ function Profile() {
                 </div>
             </section>
 
-            <aside className={styles.containerCollection}>
-            {cardImages.map((element => (
-                       <div  className={styles.itemCollection}>
-                             <img className={styles.filterImg} src={element.urlImage} />
-                             <div className={styles.controlsFeed}>
-                               <div className={styles.containerControls}>
-                                    <span><img className={styles.iconsControls} src="./src/assets/coracao.png" /></span>
-                                    <p className={styles.statistics}>100</p>
-                                    <span><img className={styles.iconComment} src="./src/assets/comente.png" /></span>
-                                    <p className={styles.statistics}>20</p>
-                               </div>
-
-                               <div>
-                                <span><img className={styles.iconsControls} src="./src/assets/opcoes.png" /></span>
-                               </div>
-                             </div>
-                       </div>
-                    )))}  
+          <aside className={styles.containerCollection}>
+            {cardImages.map((element) => (
+            <ItemCollection key={element.urlImage} imagem={element.urlImage} />
+            ))}
             </aside>
-
             <Footer />
         </>
     )

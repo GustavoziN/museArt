@@ -108,6 +108,26 @@
     margin: 0px 10px;
 }
 
+
+
+.coracao {
+  fill: transparent;
+  transition: color 0.3s, fill 0.3s;
+}
+
+.curtido {
+  color: red;
+  fill: red;
+  animation: pulsar 0.3s ease;
+}
+
+@keyframes pulsar {
+  50% {
+    transform: scale(1.3);
+  }
+}
+
+
 /* RESPONSIVIDADE */
 
 @media(max-width: 768px) {
